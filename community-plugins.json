@@ -81296,5 +81296,11 @@
     "author": "walterlezerus",
     "description": "Import Kindle, Kobo and KOReader highlights into book notes. Re-imports add only new highlights and keep your edits. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "redtorchsecuritysolutions/highlights-hub"
-  }
-]
+  },
+  {
+    "id": "list-to-mermaid",
+    "name": "List to Mermaid",
+    "author": "taole",
+    "description": "Convert nested Markdown lists into Mermaid tree diagrams, with options for direction, node shape, edge curve and depth-based colors.",
+    "repo": "gosutogurasu/obsidian-list-to-mermaid"
+  }]
